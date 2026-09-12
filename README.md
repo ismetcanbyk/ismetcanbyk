@@ -24,11 +24,11 @@ Feel free to explore my repositories or reach out for collaboration!
 
 <br clear="both">
 
-### **👨🏻‍💻 My npm Packages:** <code><img height="42" src="https://www.vectorlogo.zone/logos/npmjs/npmjs-ar21.svg"></code>
+### **🌟 Open Source Contributions:**
 
-- <a href="https://www.npmjs.com/package/ismetcan" target="_blank" rel="noopener noreferrer">Personal CLI business card. Run <b>npx ismetcan</b> to get to know me!</a>
-- <a href="https://www.npmjs.com/package/turkey-location-data" target="_blank" rel="noopener noreferrer">List of provinces, districts and neighborhoods in Turkey. <b>turkey-location-data</b></a>
-- <a href="https://www.npmjs.com/package/turkey-iban-validator" target="_blank" rel="noopener noreferrer">Validate Turkish IBANs and validate all IBANs. <b>turkey-iban-validator</b></a>
+- 📍 <a href="https://www.npmjs.com/package/turkey-location-data" target="_blank" rel="noopener noreferrer"><b>turkey-location-data</b></a> — Comprehensive dataset of provinces, districts, and neighborhoods in Turkey.
+- 💳 <a href="https://www.npmjs.com/package/turkey-iban-validator" target="_blank" rel="noopener noreferrer"><b>turkey-iban-validator</b></a> — Fast Turkish and international IBAN validator with ISO 7064 Mod-97 checksum.
+- ⚡ <a href="https://github.com/colinhacks/zod" target="_blank" rel="noopener noreferrer"><b>colinhacks/zod</b></a> — Contributed proposal and design for <code>z.iban()</code> format validator with ISO 7064 Mod-97 checksum (<a href="https://github.com/colinhacks/zod/issues/6565" target="_blank" rel="noopener noreferrer">#6565</a>).
 
 <br>
 
@@ -51,4 +51,8 @@ Feel free to explore my repositories or reach out for collaboration!
 <a href="mailto:ismetcanbyk@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ismetcanbyk@gmail.com-blue?style=flat&logo=gmail"></a>
 <a href="https://www.linkedin.com/in/ismet-can-byk/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-@ismetcanbyk-blue?style=flat&logo=linkedin"></a>
 <a href="https://www.instagram.com/ismetcanbyk/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@ismetcanbyk-pink?style=flat&logo=instagram"></a>
+</p>
+
+<p align="center">
+  💼 <i>Looking for my interactive CLI resume? Run <code>npx ismetcan</code> in your terminal!</i>
 </p>
