@@ -26,6 +26,7 @@ Feel free to explore my repositories or reach out for collaboration!
 
 ### **🌟 Open Source Contributions:**
 
+- 🦊 **Zen Browser — Local Developer Mode** — Contributed a toolbar for localhost pages with quick access to Inspector, Web Console, and Network Monitor. Shipped in [Zen 1.26b](https://github.com/zen-browser/desktop/releases/tag/1.26b). [View PR #16698](https://github.com/zen-browser/desktop/pull/16698)
 - 📍 <a href="https://www.npmjs.com/package/turkey-location-data" target="_blank" rel="noopener noreferrer"><b>turkey-location-data</b></a> — Comprehensive dataset of provinces, districts, and neighborhoods in Turkey.
 - 💳 <a href="https://www.npmjs.com/package/turkey-iban-validator" target="_blank" rel="noopener noreferrer"><b>turkey-iban-validator</b></a> — Fast Turkish and international IBAN validator with ISO 7064 Mod-97 checksum.
 - ⚡ <a href="https://github.com/colinhacks/zod" target="_blank" rel="noopener noreferrer"><b>colinhacks/zod</b></a> — Contributed proposal and design for <code>z.iban()</code> format validator with ISO 7064 Mod-97 checksum (<a href="https://github.com/colinhacks/zod/issues/6565" target="_blank" rel="noopener noreferrer">#6565</a>).
